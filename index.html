@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anuma - A Private Space for Your Intelligence</title>
+  <meta name="description" content="Access every model. Switch without losing context. Keep your data private.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Anuma - A Private Space for Your Intelligence">
+  <meta property="og:description" content="Access every model. Switch without losing context. Keep your data private.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts - Nordic/Scandinavian Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GSAP for scroll animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <div class="header-inner">
+        <div class="header-left">
+          <a href="/" class="logo">
+            <img src="assets/anuma.png" alt="Anuma" class="logo-full">
+            <img src="assets/anuma icon.png" alt="Anuma" class="logo-icon">
+          </a>
+        </div>
+        <div class="header-right">
+          <div class="header-buttons">
+            <a href="#" class="nav-btn">Request Access</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <a href="#waitlist" class="announcement-link">
+      <span class="announcement-text">Use any AI model without losing your memory or privacy.</span>
+      <span class="announcement-cta">
+        Request Access
+        <span class="announcement-arrow">→</span>
+      </span>
+    </a>
+  </div>
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-heading">
+          <h1 class="hero-headline">
+            <span class="hero-line">A private space</span>
+            <span class="hero-line">for your intelligence.</span>
+          </h1>
+        </div>
+      </div>
+      <div class="hero-media">
+        <video class="hero-video" autoplay loop muted playsinline>
+          <source src="assets/Product Preview.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="features-container">
+      <div class="features-header">
+        <h2 class="features-headline">Anuma is a private, multi-model AI chat app where your memory stays with you across models.</h2>
+        <p class="features-body">One personal, portable memory layer that works across every leading model (ChatGPT, Gemini, Grok, etc.) and every agent.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-media feature-media-blue">
+            <video autoplay loop muted playsinline>
+              <source src="assets/privacy.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="feature-content">
+            <h3 class="feature-title">Private by design</h3>
+            <p class="feature-description">All data is encrypted and designed to be local-first. We never log, store, or train on user data, mitigating surveillance risk.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-media feature-media-stone">
+            <video autoplay loop muted playsinline>
+              <source src="assets/memory.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="feature-content">
+            <h3 class="feature-title">Personal to you</h3>
+            <p class="feature-description">Corporations do not own your memory. It belongs entirely to the user who can inspect, edit, export, add, and delete it at any time.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-media feature-media-sage">
+            <video autoplay loop muted playsinline>
+              <source src="assets/orchestration.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="feature-content">
+            <h3 class="feature-title">One SDK for AI development</h3>
+            <p class="feature-description">A flexible developer platform (SDK) for building privacy-first apps and agents with built-in persistent memory, AI interoperability, and monetization tools, powered by ZetaChain.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog-section" id="blog">
+    <div class="wide-container blog-content">
+      <div class="blog-text">
+        <p class="blog-headline">Today, your context is scattered across many different AI tools. Each tool becomes a silo - forcing you to restart, explain yourself over again, rebuilding preferences, and restarting new projects from scratch. Anuma exists to fix that.</p>
+        <a href="#" class="text-link">
+          Read more
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 8h10M9 4l4 4-4 4"/>
+          </svg>
+        </a>
+      </div>
+      <div class="blog-image">
+        <div class="blog-image-placeholder">
+          <span>Article UI Mockup</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Waitlist -->
+  <section class="waitlist" id="waitlist">
+    <div class="waitlist-container">
+      <div class="waitlist-content">
+        <p class="waitlist-tagline">Join the waitlist</p>
+        <h2 class="waitlist-headline">Your access to Anuma starts here.</h2>
+        <a href="#" class="waitlist-btn">Request Access</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wide-container footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="logo"><img src="assets/anuma.png" alt="Anuma"></a>
+      </div>
+
+      <nav class="footer-nav">
+        <div class="footer-nav-group">
+          <h4 class="footer-nav-title">Legal</h4>
+          <a href="#" class="footer-link">Terms of Service</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+        </div>
+        <div class="footer-nav-group">
+          <h4 class="footer-nav-title">Company</h4>
+          <a href="#" class="footer-link">Media Kit</a>
+        </div>
+        <div class="footer-nav-group">
+          <h4 class="footer-nav-title">Community</h4>
+          <a href="https://x.com/anumaai" class="footer-link" target="_blank" rel="noopener">X</a>
+          <a href="https://discord.gg/7HZrkCDzHt" class="footer-link" target="_blank" rel="noopener">Discord</a>
+          <a href="https://t.me/AnumaAI" class="footer-link" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://www.reddit.com/r/Anuma_AI/" class="footer-link" target="_blank" rel="noopener">Reddit</a>
+          <a href="https://www.linkedin.com/company/anuma-ai" class="footer-link" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </nav>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Anuma AI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="scroll-animations.js"></script>
+</body>
+</html>
